@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دار الزيت|OLIVE OIL HOUSE - زيت زيتون من شمال سيناء</title>
+  <meta name="description" content="زيت زيتون من أرض شمال سيناء، نقيّ كما الطبيعة. اكتشف قصة دار الزيت.">
+  <!-- خطوط Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <!-- ملف الأنماط -->
+  <link rel="stylesheet" href="style.css">
+  <!-- ملف الجافاسكربت -->
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content fade-in" data-en="From the land of Sinai... pure as nature.">
+      <div class="hero__logo" aria-label="شعار دار الزيت">
+        <!-- شعار SVG مبسط -->
+        <svg width="80" height="80" viewBox="0 0 80 80" role="img" aria-labelledby="logoTitle logoDesc">
+          <title id="logoTitle">دار الزيت</title>
+          <desc id="logoDesc" >شعار بسيط لورقة زيتون</desc>
+          <circle cx="40" cy="40" r="38" stroke="var(--gold)" stroke-width="2" fill="transparent"/>
+          <path d="M25 50 C35 30, 55 30, 55 50" fill="var(--olive-500)"/>
+          <line x1="40" y1="55" x2="40" y2="22" stroke="var(--olive-700)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h1 class="hero__headline">من أرض سيناء... نقيّ كما الطبيعة</h1>
+      <p class="hero__subheadline">زيت زيتون بكر ممتاز، معصور باردًا من بساتين شمال سيناء الغنية بالشمس والهواء النقي.</p>
+      <a href="#product" class="btn btn--primary" aria-label="اذهب إلى قسم المنتج">اشترِ الآن</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- STORY -->
+    <section class="story section fade-in" id="story">
+      <div class="container">
+        <h2 class="section__title">حكاية دار الزيت</h2>
+        <p class="section__intro">من البذرة إلى القارورة، نسرد لك مراحل إنتاج زيتنا بخطوات واضحة وشفافة.</p>
+        <div class="timeline">
+          <article class="timeline__step" aria-label="مرحلة الزراعة" data-en="Cultivation">
+            <img src="yupp-generated-image-821555.jpg" alt="حقل زيتون" loading="lazy">
+            <h3>1. الزراعة</h3>
+            <p>نزرع الأشجار في تربة شمال سيناء الغنية، ونرعاها بمياه نقية وأساليب زراعة مستدامة.</p>
+          </article>
+          <article class="timeline__step" aria-label="مرحلة العصر البارد" data-en="Cold Pressing">
+            <img src="yupp-generated-image-332119.png" alt="معصرة زيتون" loading="lazy">
+            <h3>2. العصر البارد</h3>
+            <p>يُعصر الزيت على البارد للحفاظ على كل قطرة من النكهة والقيمة الغذائية.</p>
+          </article>
+          <article class="timeline__step" aria-label="مرحلة التعبئة" data-en="Bottling">
+            <img src="WhatsApp Image 2025-11-12 at 11.08.45.jpeg" alt="زجاجات زيت" loading="lazy">
+            <h3>3. التعبئة</h3>
+            <p>نعبئ الزيت في زجاجات معتمدة، مع ختم ضمان الجودة لتصل إليك طازجة وآمنة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT -->
+    <section class="product section" id="product">
+      <div class="container product__grid fade-in">
+        <div class="product__media">
+          <figure class="product__image">
+            <img src="دار الزيت.png" alt="زجاجة زيت زيتون زيتان" loading="lazy" class="tilt">
+            <figcaption class="roo">زجاجة زجاجية شفافة سعة نصف لتر 500 ml </figcaption>
+          </figure>
+        </div>
+        <div class="product__details">
+          <h2 class="section__title">زيت الزيتون البكر الممتاز</h2>
+          <p class="product__description">زيت غني بطعم الفاكهة، مع نكهة خفيفة من الأعشاب البرية ولمسة نهائية فلفلية. محمل بالدهون الصحية ومضادات الأكسدة الطبيعية.</p>
+
+          <ul class="product__highlights">
+            <li><span aria-hidden="true">🌿</span> غني بالبوليفينولات الطبيعية</li>
+            <li><span aria-hidden="true">💪</span> يدعم صحة القلب بفضل الأحماض الدهنية الأحادية</li>
+            <li><span aria-hidden="true">🔥</span> مثالي للطهي البارد والسلطات والمخبوزات</li>
+          </ul>
+
+          <p class="product__price" aria-live="polite"><strong id="productPrice">250 جنيه / لتر</strong></p>
+
+          <div class="product__actions">
+            <button class="btn btn--secondary" data-action="add-cart" aria-label="أضف المنتج إلى السلة">أضف للسلة</button>
+            <button class="btn btn--primary" data-action="buy-now" aria-label="اشتر الآن">اشترِ الآن</button>
+          </div>
+
+          <p class="product__note">* السعر يشمل التوصيل .</p>
+        </div>
+      </div>
+    </section>
+     <section class="product section" id="product">
+      <div class="container product__grid fade-in">
+        <div class="product__media">
+          <figure class="product__image">
+            <img src="yupp-generated-image-683959.jpg" alt="زجاجة زيت زيتون زيتان" loading="lazy" class="tilt">
+            <figcaption class="roo">زجاجة زجاجية شفافة سعة لتر  1000 ml</figcaption>
+          </figure>
+        </div>
+        <div class="product__details">
+          <h2 class="section__title">زيت الزيتون البكر الممتاز</h2>
+          <p class="product__description">زيت غني بطعم الفاكهة، مع نكهة خفيفة من الأعشاب البرية ولمسة نهائية فلفلية. محمل بالدهون الصحية ومضادات الأكسدة الطبيعية.</p>
+
+          <ul class="product__highlights">
+            <li><span aria-hidden="true">🌿</span> غني بالبوليفينولات الطبيعية</li>
+            <li><span aria-hidden="true">💪</span> يدعم صحة القلب بفضل الأحماض الدهنية الأحادية</li>
+            <li><span aria-hidden="true">🔥</span> مثالي للطهي البارد والسلطات والمخبوزات</li>
+          </ul>
+
+          <p class="product__price" aria-live="polite"><strong id="productPrice">250 جنيه / لتر</strong></p>
+
+          <div class="product__actions">
+            <button class="btn btn--secondary" data-action="add-cart" aria-label="أضف المنتج إلى السلة">أضف للسلة</button>
+            <button class="btn btn--primary" data-action="buy-now" aria-label="اشتر الآن">اشترِ الآن</button>
+          </div>
+
+          <p class="product__note">* السعر يشمل التوصيل .</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOURCE & MAP -->
+    <section class="source section fade-in" id="source">
+      <div class="container source__grid">
+        <div>
+          <h2 class="section__title">منبعنا</h2>
+          <h3>شمال سيناء، حيث الشمس الذهبية والرطوبة المتوازنة تمنح ثمار الزيتون مذاقًا فريدًا.</h3>
+          <p>  تتميز منطقة شمال سيناء بمناخها المتوسطي المثالي وتربتها الجيرية الغنية بالمعادن،
+                        مما يمنح زيتوننا نكهة فريدة ومميزة. أشجارنا تُروى بمياه طبيعية نقية وتنمو
+                        في بيئة صحية بعيدة عن التلوث.</p>
+        </div>
+        <figure class="source__map">
+          <img src="North_Sinai_with_names.png" alt="خريطة توضح شمال سيناء في مصر" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section fade-in" id="testimonials">
+      <div class="container">
+        <h2 class="section__title">آراء عملائنا</h2>
+        <div class="testimonials__grid">
+          <blockquote class="testimonial">
+            <p                   >  "زيت رائع بصراحة! الطعم طبيعي جدًا وفيه نكهة الزيتون الأصلية. 
+                        استخدمته في السلطة وعلى الجبنة البيضا والطعم ممتاز. التوصيل كان سريع 
+                        والتغليف محترم. انصح بيه بشدة!"</p>
+            <footer>— سلمى من العريش</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"أول مرة أجرب زيت زيتون مصري بالجودة دي. اللون أخضر جميل والريحة 
+                        طبيعية، مش زي الأنواع المغشوشة. السعر كويس جدًا بالنسبة للجودة. 
+                        الحمد لله لقيت منتج محلي يستحق الثقة."x</p>
+            <footer>— حسام من القاهرة</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>            "جربت أنواع كتير من زيت الزيتون المستورد، لكن دار الزيت فاجأني 
+                        بالجودة العالية. الطعم غني ومتوازن، والفوائد الصحية واضحة. 
+                        التعامل محترم والتوصيل في الميعاد بالظبط."</p>
+            <footer>— الشيف ليلى</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERY & TRUST -->
+    <section class="trust section fade-in" id="trust">
+      <div class="container trust__grid">
+        <div class="trust__item">
+          <span aria-hidden="true">🚚</span>
+          <h3>توصيل سريع</h3>
+          <p>داخل مصر خلال 2-4 أيام عمل.</p>
+        </div>
+        <div class="trust__item">
+          <span aria-hidden="true">💳</span>
+          <h3>دفع عند الاستلام</h3>
+          <p>سهولة وأمان في كل طلبية.</p>
+        </div>
+        <div class="trust__item">
+          <span aria-hidden="true">🔁</span>
+          <h3>ضمان الإرجاع</h3>
+          <p>إرجاع خلال 7 أيام إذا لم يناسبك.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STICKY PURCHASE BAR -->
+  <aside class="purchase-bar" aria-label="شريط الشراء">
+    <div class="purchase-bar__content">
+      <span>زيت الزيتون البكر الممتاز</span>
+      <strong id="footerPrice">250 جنيه / نصف لتر</strong>
+    </div>
+    <button class="btn btn--primary btn--small" data-action="buy-now" aria-label="اشتر زيت الزيتون الآن">اشترِ الآن</button>
+  </aside>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <h>دار الزيت| Olive Oil House</h3>
+        <p>زيت زيتون بكر ممتاز من قلب شمال سيناء.</p>
+      </div>
+      <nav class="footer__links" aria-label="روابط سريعة">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#story">قصتنا</a></li>
+          <li><a href="#product">المنتج</a></li>
+          <li><a href="#testimonials">المراجعات</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <div class="footer__contact">
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li><a href="tel:+201234567890" aria-label="اتصل على رقم 01234567890">01234567890</a></li>
+          <li><a href="mailto:hello@zaytan.com" aria-label="راسلنا على hello@zaytan.com">hello@zaytan.com</a></li>
+          <li><a href="https://maps.google.com" target="_blank" rel="noopener" aria-label="افتح موقعنا على الخريطة">شمال سيناء، مصر</a></li>
+        </ul>
+        <div class="footer__social" aria-label="وسائل التواصل الاجتماعي">
+          <a href="#" aria-label="فيسبوك">ف</a>
+          <a href="#" aria-label="إنستغرام">إ</a>
+          <a href="#" aria-label="تيك توك">ت</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__copy">© 2025 Olive Oil House|دار الزيت جميع الحقوق محفوظة.</p>
+  </footer>
+</body>
+</html>
